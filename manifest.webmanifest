@@ -1,0 +1,9 @@
+{
+  "name": "World TV",
+  "short_name": "World TV",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "Discover authorized live TV streams from around the world."
+}
